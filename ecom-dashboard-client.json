@@ -1,5 +1,5 @@
 {
-  "client_id": "https://WSTAW-ADRES/ecom-dashboard-client.json",
+  "client_id": "https://fullname-0.github.io/E/ecom-dashboard-client.json",
   "client_name": "Ecom Dashboard (lokalny)",
   "redirect_uris": [
     "http://localhost:3000/api/nextcart/callback"
