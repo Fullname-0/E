@@ -1,0 +1,16 @@
+{
+  "client_id": "https://WSTAW-ADRES/ecom-dashboard-client.json",
+  "client_name": "Ecom Dashboard (lokalny)",
+  "redirect_uris": [
+    "http://localhost:3000/api/nextcart/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "orders.read shipments.read finance.read analytics.read settings.read"
+}
