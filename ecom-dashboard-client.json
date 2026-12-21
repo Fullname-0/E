@@ -12,5 +12,5 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "orders.read shipments.read finance.read analytics.read settings.read"
+  "scope": "orders.read shipments.read finance.read analytics.read settings.read mailbox.read customers.read"
 }
