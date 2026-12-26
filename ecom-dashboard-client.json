@@ -1,16 +1,9 @@
 {
   "client_id": "https://fullname-0.github.io/E/ecom-dashboard-client.json",
   "client_name": "Ecom Dashboard (lokalny)",
-  "redirect_uris": [
-    "http://localhost:3000/api/nextcart/callback"
-  ],
-  "grant_types": [
-    "authorization_code",
-    "refresh_token"
-  ],
-  "response_types": [
-    "code"
-  ],
+  "redirect_uris": ["http://localhost:3000/api/nextcart/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
   "token_endpoint_auth_method": "none",
-  "scope": "orders.read shipments.read finance.read analytics.read settings.read mailbox.read customers.read offline_access"
+  "scope": "orders.read shipments.read finance.read analytics.read settings.read mailbox.read mailbox.write customers.read offline_access"
 }
